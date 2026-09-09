@@ -6,14 +6,7 @@ import { FaGithub } from "react-icons/fa";
 
 export default function Projects() {
   const projects = [
-    {
-      title: "Amazon Clone",
-      type: "Frontend Project",
-      stack: ["HTML", "CSS"],
-      summary: "A simple storefront concept with categories, product cards, and basic filtering.",
-      // live: "https://example.com/campusconnect",
-      github: "https://github.com/Bibechana8/AMAZONE---CLONE",
-    },
+    
     {
       title: "Library and Book Management System",
       type: "Django Full-Stack",
@@ -21,6 +14,22 @@ export default function Projects() {
       summary: "An app with user authentication, form validation, and a dashboard for profile updates.",
       // live: "https://example.com/studysync",
       github: "https://github.com/Bibechana8/Django",
+    },
+    {
+      title: "Fullstack TweetList Application",
+      type: "Django Full-Stack",
+      stack: ["Python", "Django", "HTML", "CSS"],
+      summary: "A social media-like application featuring user authentication, tweet creation, and responsive design.",
+      // live: "https://example.com/tweetlist",
+      github: "https://github.com/Bibechana8/Django_project",
+    },
+    {
+      title: "Amazon Clone",
+      type: "Frontend Project",
+      stack: ["HTML", "CSS"],
+      summary: "A simple storefront concept with categories, product cards, and basic filtering.",
+      // live: "https://example.com/campusconnect",
+      github: "https://github.com/Bibechana8/AMAZONE---CLONE",
     },
     {
       title: "TaskFlow TO-DO",
@@ -38,14 +47,7 @@ export default function Projects() {
       // live: "https://example.com/snakegame",
       github: "https://github.com/Bibechana8/PYTHON",
     },
-    {
-      title: "Tweet-list",
-      type: "Django Full-Stack",
-      stack: ["Python", "Django", "HTML", "CSS"],
-      summary: "A social media-like application featuring user authentication, tweet creation, and responsive design.",
-      // live: "https://example.com/tweetlist",
-      github: "https://github.com/Bibechana8/Django_project",
-    },
+    
     {
       title: "Interactive Mini-Game",
       type: "JavaScript Project",
