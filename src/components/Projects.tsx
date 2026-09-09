@@ -15,7 +15,7 @@ export default function Projects() {
       github: "https://github.com/Bibechana8/AMAZONE---CLONE",
     },
     {
-      title: "SignUp-Login Form",
+      title: "Library and Book Management System",
       type: "Django Full-Stack",
       stack: ["Python", "Django", "HTML", "CSS"],
       summary: "An app with user authentication, form validation, and a dashboard for profile updates.",
